@@ -1,0 +1,1362 @@
+2026-04-06 10:56:08,128 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\40a61643b2dd4e58ac701a75a0a8b3ce_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-06 10:56:08,377 | INFO |   Total pages: 18
+2026-04-06 10:56:08,388 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-06 10:56:08,395 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-06 10:56:08,427 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-06 10:56:08,432 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-06 10:56:08,455 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-06 10:56:08,476 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-06 10:56:08,512 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-06 10:56:08,519 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-06 10:56:08,531 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-06 10:56:08,548 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-06 10:56:08,592 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-06 10:56:08,602 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-06 10:56:08,630 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-06 10:56:08,636 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-06 10:56:08,643 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-06 10:56:08,650 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-06 10:56:08,658 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-06 10:56:08,670 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-06 10:56:08,671 | INFO | Extraction complete. Total chars: 2026
+2026-04-06 10:56:08,672 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-06 10:56:08,672 | INFO | --------------------------------------------------------------------------------
+2026-04-06 13:37:52,513 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\04f2d5712dea4d45ae31983329d2c20b_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-06 13:37:52,712 | INFO |   Total pages: 18
+2026-04-06 13:37:52,725 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-06 13:37:52,730 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-06 13:37:52,749 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-06 13:37:52,754 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-06 13:37:52,776 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-06 13:37:52,795 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-06 13:37:52,825 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-06 13:37:52,830 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-06 13:37:52,837 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-06 13:37:52,843 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-06 13:37:52,875 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-06 13:37:52,886 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-06 13:37:52,916 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-06 13:37:52,921 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-06 13:37:52,925 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-06 13:37:52,930 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-06 13:37:52,935 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-06 13:37:52,948 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-06 13:37:52,950 | INFO | Extraction complete. Total chars: 2026
+2026-04-06 13:37:52,951 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-06 13:37:52,951 | INFO | --------------------------------------------------------------------------------
+2026-04-06 13:37:53,028 | INFO | Starting background AI processing for lecture 2
+2026-04-06 13:37:53,029 | INFO | Loading Summarizer Model (sshleifer/distilbart-cnn-12-6)...
+2026-04-06 13:37:53,747 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 13:37:53,777 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbart-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-04-06 13:37:53,816 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sshleifer/distilbart-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-04-06 13:37:53,885 | ERROR | Failed AI processing for lecture 2: "Unknown task summarization, available tasks are ['any-to-any', 'audio-classification', 'automatic-speech-recognition', 'depth-estimation', 'document-question-answering', 'feature-extraction', 'fill-mask', 'image-classification', 'image-feature-extraction', 'image-segmentation', 'image-text-to-text', 'keypoint-matching', 'mask-generation', 'ner', 'object-detection', 'sentiment-analysis', 'table-question-answering', 'text-classification', 'text-generation', 'text-to-audio', 'text-to-speech', 'token-classification', 'video-classification', 'zero-shot-audio-classification', 'zero-shot-classification', 'zero-shot-image-classification', 'zero-shot-object-detection']"
+2026-04-06 13:37:53,890 | INFO | Background AI processing completed for lecture 2
+2026-04-06 13:58:21,983 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\c2a2478493f748729f1929ab04680f97_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-06 13:58:22,303 | INFO |   Total pages: 18
+2026-04-06 13:58:22,314 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-06 13:58:22,321 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-06 13:58:22,341 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-06 13:58:22,345 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-06 13:58:22,369 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-06 13:58:22,395 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-06 13:58:22,420 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-06 13:58:22,425 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-06 13:58:22,431 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-06 13:58:22,439 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-06 13:58:22,471 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-06 13:58:22,482 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-06 13:58:22,516 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-06 13:58:22,522 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-06 13:58:22,527 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-06 13:58:22,532 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-06 13:58:22,537 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-06 13:58:22,550 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-06 13:58:22,551 | INFO | Extraction complete. Total chars: 2026
+2026-04-06 13:58:22,552 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-06 13:58:22,552 | INFO | --------------------------------------------------------------------------------
+2026-04-06 13:58:22,622 | INFO | Starting background AI processing for lecture 3
+2026-04-06 13:58:22,623 | INFO | Loading Summarizer Model (sshleifer/distilbart-cnn-12-6)...
+2026-04-06 13:58:23,735 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 13:58:23,850 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbart-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-04-06 13:58:24,235 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-04-06 13:59:18,593 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/xet-read-token/a4f8f3ea906ed274767e9906dbaede7531d660ff "HTTP/1.1 200 OK"
+2026-04-06 14:05:40,663 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-06 14:05:40,958 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6 "HTTP/1.1 200 OK"
+2026-04-06 14:05:52,602 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/generation_config.json "HTTP/1.1 404 Not Found"
+2026-04-06 14:05:52,604 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-06 14:05:52,853 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:05:52,884 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbart-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-04-06 14:05:53,164 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-06 14:05:53,434 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-06 14:05:53,514 | ERROR | Error summarizing: The following `model_kwargs` are not used by the model: ['framework'] (note: typos in the generate arguments will also show up in this list)
+2026-04-06 14:05:53,514 | INFO | Loading QG Model (valhalla/t5-small-qg-prepend)...
+2026-04-06 14:06:03,843 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:06:03,875 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 14:06:03,912 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 14:06:04,920 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:06:04,956 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 14:06:05,220 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-06 14:06:05,491 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-06 14:06:05,771 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-04-06 14:06:06,261 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/xet-read-token/6c7b8044e67af4742270e96f974bee864760bd4c "HTTP/1.1 200 OK"
+2026-04-06 14:07:02,820 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-06 14:07:03,079 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend "HTTP/1.1 200 OK"
+2026-04-06 14:07:03,362 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/commits/main "HTTP/1.1 200 OK"
+2026-04-06 14:07:03,634 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-06 14:07:03,922 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/commits/refs%2Fpr%2F1 "HTTP/1.1 200 OK"
+2026-04-06 14:07:04,181 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/refs%2Fpr%2F1/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-06 14:07:04,460 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/refs%2Fpr%2F1/model.safetensors "HTTP/1.1 302 Found"
+2026-04-06 14:07:04,715 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/xet-read-token/2b17f0b4f0da5b316eeb9fd5b655dd9b5aa99644 "HTTP/1.1 200 OK"
+2026-04-06 14:07:13,660 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/generation_config.json "HTTP/1.1 404 Not Found"
+2026-04-06 14:07:13,955 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:07:14,010 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 14:07:14,318 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:07:14,388 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-06 14:07:14,693 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-06 14:07:15,050 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-06 14:07:15,450 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-06 14:07:15,782 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/spiece.model "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:07:15,871 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/spiece.model "HTTP/1.1 200 OK"
+2026-04-06 14:07:16,155 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/spiece.model "HTTP/1.1 200 OK"
+2026-04-06 14:07:17,202 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/tokenizer.json "HTTP/1.1 404 Not Found"
+2026-04-06 14:07:17,485 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/added_tokens.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:07:17,550 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/added_tokens.json "HTTP/1.1 200 OK"
+2026-04-06 14:07:17,831 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/added_tokens.json "HTTP/1.1 200 OK"
+2026-04-06 14:07:18,131 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:07:18,195 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-04-06 14:07:18,490 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-04-06 14:07:18,849 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-04-06 14:07:18,864 | ERROR | Failed AI processing for lecture 3: `tiktoken` is required to read a `tiktoken` file. Install it with `pip install tiktoken`.
+2026-04-06 14:07:18,864 | INFO | Background AI processing completed for lecture 3
+2026-04-06 14:07:41,426 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/commits/main "HTTP/1.1 504 Gateway Time-out"
+2026-04-06 14:09:37,094 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\62d92f8e2644476b9a80bd2d87f41261_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-06 14:09:37,321 | INFO |   Total pages: 18
+2026-04-06 14:09:37,329 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-06 14:09:37,333 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-06 14:09:37,343 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-06 14:09:37,347 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-06 14:09:37,365 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-06 14:09:37,378 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-06 14:09:37,398 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-06 14:09:37,402 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-06 14:09:37,406 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-06 14:09:37,411 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-06 14:09:37,434 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-06 14:09:37,440 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-06 14:09:37,459 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-06 14:09:37,463 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-06 14:09:37,467 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-06 14:09:37,470 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-06 14:09:37,474 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-06 14:09:37,483 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-06 14:09:37,484 | INFO | Extraction complete. Total chars: 2026
+2026-04-06 14:09:37,484 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-06 14:09:37,485 | INFO | --------------------------------------------------------------------------------
+2026-04-06 14:09:37,491 | INFO | Starting background AI processing for lecture 4
+2026-04-06 14:09:37,496 | ERROR | Error summarizing: The following `model_kwargs` are not used by the model: ['framework'] (note: typos in the generate arguments will also show up in this list)
+2026-04-06 14:09:37,496 | INFO | Loading QG Model (valhalla/t5-small-qg-prepend)...
+2026-04-06 14:09:37,983 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:09:38,015 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 14:09:38,297 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:09:38,329 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 14:09:38,610 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-06 14:09:38,876 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend "HTTP/1.1 200 OK"
+2026-04-06 14:09:39,392 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/generation_config.json "HTTP/1.1 404 Not Found"
+2026-04-06 14:09:39,653 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 14:09:39,688 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 14:09:46,064 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-06 14:09:46,321 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-06 14:09:46,323 | ERROR | Failed AI processing for lecture 4: `tiktoken` is required to read a `tiktoken` file. Install it with `pip install tiktoken`.
+2026-04-06 14:09:46,323 | INFO | Background AI processing completed for lecture 4
+2026-04-06 14:09:49,773 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/commits/main "HTTP/1.1 200 OK"
+2026-04-06 14:09:50,051 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-06 14:09:50,332 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/commits/refs%2Fpr%2F1 "HTTP/1.1 200 OK"
+2026-04-06 14:09:50,592 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/refs%2Fpr%2F1/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-06 14:09:50,860 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/refs%2Fpr%2F1/model.safetensors "HTTP/1.1 302 Found"
+2026-04-06 17:49:56,475 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\af1f9b86fbf048b690538a50b255f18e_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-06 17:49:56,663 | INFO |   Total pages: 18
+2026-04-06 17:49:56,673 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-06 17:49:56,683 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-06 17:49:56,705 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-06 17:49:56,712 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-06 17:49:56,733 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-06 17:49:56,755 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-06 17:49:56,781 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-06 17:49:56,785 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-06 17:49:56,793 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-06 17:49:56,800 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-06 17:49:56,834 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-06 17:49:56,844 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-06 17:49:56,873 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-06 17:49:56,879 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-06 17:49:56,884 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-06 17:49:56,889 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-06 17:49:56,894 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-06 17:49:56,905 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-06 17:49:56,907 | INFO | Extraction complete. Total chars: 2026
+2026-04-06 17:49:56,908 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-06 17:49:56,909 | INFO | --------------------------------------------------------------------------------
+2026-04-06 17:49:56,937 | INFO | Starting background AI processing for lecture 5
+2026-04-06 17:49:56,937 | INFO | Loading Summarizer Model (sshleifer/distilbart-cnn-12-6)...
+2026-04-06 17:49:57,720 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 17:49:57,754 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbart-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-04-06 17:49:58,016 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 17:49:58,049 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbart-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-06 17:49:58,312 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-06 17:49:58,569 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-06 17:49:58,929 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 17:49:58,959 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbart-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-04-06 17:49:59,668 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-06 17:49:59,951 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6 "HTTP/1.1 200 OK"
+2026-04-06 17:50:00,284 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/commits/main "HTTP/1.1 200 OK"
+2026-04-06 17:50:00,620 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-06 17:50:01,164 | INFO | HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/commits/refs%2Fpr%2F29 "HTTP/1.1 200 OK"
+2026-04-06 17:50:01,448 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/refs%2Fpr%2F29/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-06 17:50:01,728 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/refs%2Fpr%2F29/model.safetensors "HTTP/1.1 302 Found"
+2026-04-06 17:50:02,222 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/generation_config.json "HTTP/1.1 404 Not Found"
+2026-04-06 17:50:02,478 | INFO | HTTP Request: HEAD https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 17:50:02,510 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbart-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-04-06 17:50:08,286 | INFO | Saved summary for lecture 5
+2026-04-06 17:50:08,287 | INFO | Loading QG Model (valhalla/t5-small-qg-prepend)...
+2026-04-06 17:50:08,620 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 17:50:08,654 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 17:50:08,917 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 17:50:08,917 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-06 17:50:08,948 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-06 17:50:09,231 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-06 17:50:09,508 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-06 17:50:09,880 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 17:50:09,911 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 17:50:10,188 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-06 17:50:10,457 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend "HTTP/1.1 200 OK"
+2026-04-06 17:50:10,737 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/commits/main "HTTP/1.1 200 OK"
+2026-04-06 17:50:11,000 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-06 17:50:11,002 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/generation_config.json "HTTP/1.1 404 Not Found"
+2026-04-06 17:50:11,258 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-06 17:50:11,282 | INFO | HTTP Request: GET https://huggingface.co/api/models/valhalla/t5-small-qg-prepend/commits/refs%2Fpr%2F1 "HTTP/1.1 200 OK"
+2026-04-06 17:50:11,291 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/valhalla/t5-small-qg-prepend/6c7b8044e67af4742270e96f974bee864760bd4c/config.json "HTTP/1.1 200 OK"
+2026-04-06 17:50:11,544 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/refs%2Fpr%2F1/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-06 17:50:11,806 | INFO | HTTP Request: HEAD https://huggingface.co/valhalla/t5-small-qg-prepend/resolve/refs%2Fpr%2F1/model.safetensors "HTTP/1.1 302 Found"
+2026-04-06 17:50:12,763 | INFO | Saved quiz with 3 questions for lecture 5
+2026-04-06 17:50:12,763 | INFO | Background AI processing completed for lecture 5
+2026-04-07 11:54:30,706 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\3ef042a4779f4423964340970086ff3c_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-07 11:54:31,008 | INFO |   Total pages: 18
+2026-04-07 11:54:31,022 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-07 11:54:31,028 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-07 11:54:31,048 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-07 11:54:31,052 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-07 11:54:31,078 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-07 11:54:31,114 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-07 11:54:31,151 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-07 11:54:31,157 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-07 11:54:31,163 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-07 11:54:31,170 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-07 11:54:31,199 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-07 11:54:31,208 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-07 11:54:31,236 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-07 11:54:31,240 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-07 11:54:31,245 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-07 11:54:31,249 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-07 11:54:31,254 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-07 11:54:31,275 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-07 11:54:31,276 | INFO | Extraction complete. Total chars: 2026
+2026-04-07 11:54:31,276 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-07 11:54:31,276 | INFO | --------------------------------------------------------------------------------
+2026-04-07 11:54:31,312 | INFO | Starting background AI processing for lecture 6
+2026-04-07 11:54:37,039 | INFO | Saved summary for lecture 6
+2026-04-07 11:54:38,261 | INFO | Saved quiz with 3 questions for lecture 6
+2026-04-07 11:54:38,264 | INFO | Background AI processing completed for lecture 6
+2026-04-08 14:07:09,013 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\16428f2f332644b8a80bef1fa9dd9ca7_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-08 14:07:09,303 | INFO |   Total pages: 18
+2026-04-08 14:07:09,313 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-08 14:07:09,319 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-08 14:07:09,336 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-08 14:07:09,340 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-08 14:07:09,362 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-08 14:07:09,380 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-08 14:07:09,405 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-08 14:07:09,409 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-08 14:07:09,415 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-08 14:07:09,423 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-08 14:07:09,453 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-08 14:07:09,462 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-08 14:07:09,491 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-08 14:07:09,500 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-08 14:07:09,504 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-08 14:07:09,509 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-08 14:07:09,513 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-08 14:07:09,525 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-08 14:07:09,526 | INFO | Extraction complete. Total chars: 2026
+2026-04-08 14:07:09,528 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-08 14:07:09,528 | INFO | --------------------------------------------------------------------------------
+2026-04-08 14:07:09,554 | INFO | Starting background AI processing for lecture 7
+2026-04-08 14:07:09,554 | INFO | Loading LLM (Qwen/Qwen2.5-1.5B-Instruct). This may take a moment...
+2026-04-08 14:07:10,291 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-08 14:07:10,293 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-08 14:07:10,335 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-08 14:07:16,213 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-08 14:07:16,254 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-08 14:07:16,549 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-08 14:07:16,826 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-08 14:07:17,593 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-08 14:07:17,865 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-08 14:07:17,932 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-08 14:07:26,982 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-08 14:07:27,054 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-08 14:08:24,976 | INFO | Saved summary for lecture 7
+2026-04-08 14:11:03,672 | INFO | Saved quiz with 5 questions for lecture 7
+2026-04-08 14:11:03,674 | INFO | Background AI processing completed for lecture 7
+2026-04-08 15:35:45,161 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\5283ef687d974a85a3f59b85856aa541_Introduction to Cybersecurity.pdf
+2026-04-08 15:35:45,408 | INFO |   Total pages: 51
+2026-04-08 15:35:45,425 | INFO |   Page 1/51 — 111 chars extracted
+2026-04-08 15:35:45,811 | INFO |   Page 2/51 — 6225 chars extracted
+2026-04-08 15:35:46,164 | INFO |   Page 3/51 — 6313 chars extracted
+2026-04-08 15:35:46,522 | INFO |   Page 4/51 — 4268 chars extracted
+2026-04-08 15:35:46,522 | INFO |   Page 5/51 — 0 chars extracted
+2026-04-08 15:35:46,583 | INFO |   Page 6/51 — 1199 chars extracted
+2026-04-08 15:35:46,643 | INFO |   Page 7/51 — 905 chars extracted
+2026-04-08 15:35:46,796 | INFO |   Page 8/51 — 2933 chars extracted
+2026-04-08 15:35:46,958 | INFO |   Page 9/51 — 3404 chars extracted
+2026-04-08 15:35:47,075 | INFO |   Page 10/51 — 2281 chars extracted
+2026-04-08 15:35:47,245 | INFO |   Page 11/51 — 3442 chars extracted
+2026-04-08 15:35:47,412 | INFO |   Page 12/51 — 3268 chars extracted
+2026-04-08 15:35:47,602 | INFO |   Page 13/51 — 3794 chars extracted
+2026-04-08 15:35:47,784 | INFO |   Page 14/51 — 3690 chars extracted
+2026-04-08 15:35:48,108 | INFO |   Page 15/51 — 3546 chars extracted
+2026-04-08 15:35:48,177 | INFO |   Page 16/51 — 1165 chars extracted
+2026-04-08 15:35:48,382 | INFO |   Page 17/51 — 4222 chars extracted
+2026-04-08 15:35:48,504 | INFO |   Page 18/51 — 2527 chars extracted
+2026-04-08 15:35:48,551 | INFO |   Page 19/51 — 805 chars extracted
+2026-04-08 15:35:48,706 | INFO |   Page 20/51 — 3565 chars extracted
+2026-04-08 15:35:48,895 | INFO |   Page 21/51 — 4390 chars extracted
+2026-04-08 15:35:49,066 | INFO |   Page 22/51 — 3030 chars extracted
+2026-04-08 15:35:49,231 | INFO |   Page 23/51 — 3154 chars extracted
+2026-04-08 15:35:49,398 | INFO |   Page 24/51 — 3421 chars extracted
+2026-04-08 15:35:49,442 | INFO |   Page 25/51 — 585 chars extracted
+2026-04-08 15:35:49,491 | INFO |   Page 26/51 — 900 chars extracted
+2026-04-08 15:35:49,635 | INFO |   Page 27/51 — 2675 chars extracted
+2026-04-08 15:35:49,914 | INFO |   Page 28/51 — 2023 chars extracted
+2026-04-08 15:35:49,954 | INFO |   Page 29/51 — 607 chars extracted
+2026-04-08 15:35:50,180 | INFO |   Page 30/51 — 4122 chars extracted
+2026-04-08 15:35:50,377 | INFO |   Page 31/51 — 3842 chars extracted
+2026-04-08 15:35:50,503 | INFO |   Page 32/51 — 2472 chars extracted
+2026-04-08 15:35:50,674 | INFO |   Page 33/51 — 3261 chars extracted
+2026-04-08 15:35:50,777 | INFO |   Page 34/51 — 2105 chars extracted
+2026-04-08 15:35:50,937 | INFO |   Page 35/51 — 2908 chars extracted
+2026-04-08 15:35:51,024 | INFO |   Page 36/51 — 2635 chars extracted
+2026-04-08 15:35:51,049 | INFO |   Page 37/51 — 702 chars extracted
+2026-04-08 15:35:51,076 | INFO |   Page 38/51 — 732 chars extracted
+2026-04-08 15:35:51,177 | INFO |   Page 39/51 — 3152 chars extracted
+2026-04-08 15:35:51,274 | INFO |   Page 40/51 — 2974 chars extracted
+2026-04-08 15:35:51,362 | INFO |   Page 41/51 — 2956 chars extracted
+2026-04-08 15:35:51,422 | INFO |   Page 42/51 — 1641 chars extracted
+2026-04-08 15:35:51,490 | INFO |   Page 43/51 — 2232 chars extracted
+2026-04-08 15:35:51,565 | INFO |   Page 44/51 — 2657 chars extracted
+2026-04-08 15:35:51,806 | INFO |   Page 45/51 — 2925 chars extracted
+2026-04-08 15:35:51,977 | INFO |   Page 46/51 — 6287 chars extracted
+2026-04-08 15:35:52,064 | INFO |   Page 47/51 — 3065 chars extracted
+2026-04-08 15:35:52,093 | INFO |   Page 48/51 — 822 chars extracted
+2026-04-08 15:35:52,167 | INFO |   Page 49/51 — 2173 chars extracted
+2026-04-08 15:35:52,283 | INFO |   Page 50/51 — 3721 chars extracted
+2026-04-08 15:35:52,381 | INFO |   Page 51/51 — 3146 chars extracted
+2026-04-08 15:35:52,382 | INFO | Extraction complete. Total chars: 139078
+2026-04-08 15:35:52,382 | INFO | Preview: Introduction to Cybersecurity The introductory course for those who want to explore the world of cybersecurity.  Table of Contents Welcome ................................................................................................................................................................. 1 Course Overview ..................................................................................................................................................... 1 Chapter 1: The Need for Cyber...
+2026-04-08 15:35:52,382 | INFO | --------------------------------------------------------------------------------
+2026-04-08 15:35:52,408 | INFO | Starting background AI processing for lecture 8
+2026-04-08 15:35:52,409 | INFO | Loading LLM (Qwen/Qwen2.5-1.5B-Instruct). This may take a moment...
+2026-04-08 15:35:53,122 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-08 15:35:53,170 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-08 15:35:53,456 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-08 15:35:53,510 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-08 15:35:53,849 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-08 15:35:54,122 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-08 15:35:54,873 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-08 15:35:55,156 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-08 15:35:55,192 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-08 15:36:02,768 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-08 15:36:02,814 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-08 16:00:31,015 | INFO | Saved summary for lecture 8
+2026-04-08 16:02:55,822 | INFO | Saved quiz with 5 questions for lecture 8
+2026-04-08 16:02:55,822 | INFO | Background AI processing completed for lecture 8
+2026-04-20 12:18:13,023 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\a5e794de9c7445f1a75a95b40c2b8475_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-20 12:18:13,434 | INFO |   Total pages: 18
+2026-04-20 12:18:13,448 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-20 12:18:13,454 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-20 12:18:13,472 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-20 12:18:13,478 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-20 12:18:13,502 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-20 12:18:13,523 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-20 12:18:13,551 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-20 12:18:13,556 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-20 12:18:13,563 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-20 12:18:13,572 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-20 12:18:13,606 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-20 12:18:13,619 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-20 12:18:13,673 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-20 12:18:13,682 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-20 12:18:13,688 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-20 12:18:13,694 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-20 12:18:13,701 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-20 12:18:13,718 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-20 12:18:13,720 | INFO | Extraction complete. Total chars: 2026
+2026-04-20 12:18:13,720 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-20 12:18:13,720 | INFO | --------------------------------------------------------------------------------
+2026-04-20 12:18:13,754 | INFO | Starting background AI processing for lecture 9
+2026-04-20 12:18:13,755 | INFO | Loading LLM (Qwen/Qwen2.5-1.5B-Instruct). This may take a moment...
+2026-04-20 12:18:14,679 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 12:18:14,682 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-20 12:18:14,714 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 12:18:15,019 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 12:18:15,051 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 12:18:15,355 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 12:18:15,628 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 12:18:16,714 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 12:18:16,973 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 12:18:17,004 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 12:18:33,126 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 12:18:33,169 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-20 12:19:48,627 | INFO | Saved summary for lecture 9
+2026-04-20 12:23:39,066 | INFO | Saved quiz with 5 questions for lecture 9
+2026-04-20 12:23:39,066 | INFO | Background AI processing completed for lecture 9
+2026-04-20 15:25:12,489 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-20 15:25:13,339 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:25:13,372 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 15:25:13,638 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:25:13,668 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 15:25:13,945 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 15:25:14,201 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 15:25:14,736 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 15:25:14,998 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:25:15,031 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 15:25:21,302 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:25:21,341 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-20 15:26:15,694 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-20 15:26:16,366 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:26:16,400 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 15:26:16,672 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:26:16,703 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 15:26:16,964 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 15:26:17,221 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 15:26:17,756 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 15:26:18,023 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:26:18,024 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-20 15:26:18,062 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 15:26:21,569 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:26:21,611 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-20 15:27:20,505 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\12976c310f9d41848f4faf5e6609581f_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-20 15:27:20,939 | INFO |   Total pages: 18
+2026-04-20 15:27:20,957 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-20 15:27:20,962 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-20 15:27:20,986 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-20 15:27:20,991 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-20 15:27:21,017 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-20 15:27:21,037 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-20 15:27:21,063 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-20 15:27:21,069 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-20 15:27:21,076 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-20 15:27:21,084 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-20 15:27:21,123 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-20 15:27:21,133 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-20 15:27:21,164 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-20 15:27:21,169 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-20 15:27:21,174 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-20 15:27:21,178 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-20 15:27:21,186 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-20 15:27:21,201 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-20 15:27:21,202 | INFO | Extraction complete. Total chars: 2026
+2026-04-20 15:27:21,202 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-20 15:27:21,203 | INFO | --------------------------------------------------------------------------------
+2026-04-20 15:27:21,234 | INFO | Starting AI processing for lecture 10
+2026-04-20 15:30:04,589 | INFO | Completed AI processing for lecture 10 (0 questions)
+2026-04-20 15:37:18,142 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-20 15:37:19,412 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:37:19,444 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 15:37:19,713 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:37:19,745 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 15:37:20,006 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 15:37:20,260 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 15:37:20,933 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 15:37:21,206 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:37:21,240 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 15:37:27,548 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:37:27,585 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-20 15:39:27,416 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-20 15:39:28,128 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:39:28,161 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 15:39:28,422 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:39:28,454 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 15:39:28,716 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 15:39:28,977 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 15:39:29,527 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 15:39:29,793 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:39:29,825 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 15:39:32,884 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 15:39:32,915 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-20 15:40:11,821 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\app\api\routes\..\..\..\uploads\ec646ac58b2846d48f9dd019a95a4665_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-20 15:40:12,319 | INFO |   Total pages: 18
+2026-04-20 15:40:12,332 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-20 15:40:12,343 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-20 15:40:12,367 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-20 15:40:12,370 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-20 15:40:12,404 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-20 15:40:12,421 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-20 15:40:12,445 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-20 15:40:12,449 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-20 15:40:12,453 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-20 15:40:12,458 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-20 15:40:12,478 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-20 15:40:12,484 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-20 15:40:12,502 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-20 15:40:12,505 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-20 15:40:12,509 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-20 15:40:12,512 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-20 15:40:12,515 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-20 15:40:12,523 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-20 15:40:12,525 | INFO | Extraction complete. Total chars: 2026
+2026-04-20 15:40:12,525 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-20 15:40:12,526 | INFO | --------------------------------------------------------------------------------
+2026-04-20 15:40:12,552 | INFO | Starting AI processing for lecture 11
+2026-04-20 15:43:46,141 | INFO | RAW MODEL OUTPUT:
+[
+  {
+    "question": "Which statement best describes what Machine Learning is?",
+    "topic": "Machine Learning",
+    "options": [
+      {"text": "Machine Learning is getting computers to program themselves.", "is_correct": true},
+      {"text": "Machine Learning is automating the process of automation.", "is_correct": false},
+      {"text": "Machine Learning is like farming or gardening.", "is_correct": false},
+      {"text": "Machine Learning is about creating new algorithms.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "How do we typically use Machine Learning?",
+    "topic": "Machine Learning Applications",
+    "options": [
+      {"text": "Finance", "is_correct": false},
+      {"text": "Space Exploration", "is_correct": false},
+      {"text": "Robotics", "is_correct": false},
+      {"text": "Information Extraction", "is_correct": true},
+      {"text": "Social Networks", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What type of learning involves training with only a few desired outputs?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "Supervised Learning", "is_correct": false},
+      {"text": "Unsupervised Learning", "is_correct": false},
+      {"text": "Reinforcement Learning", "is_correct": false},
+      {"text": "Semi-supervised Learning", "is_correct": true}
+    ]
+  },
+  {
+    "question": "In which field can we find an example of 'Image Captioning'?",
+    "topic": "Machine Learning Applications",
+    "options": [
+      {"text": "Finance", "is_correct": false},
+      {"text": "Space Exploration", "is_correct": false},
+      {"text": "Robotics", "is_correct": false},
+      {"text": "Information Extraction", "is_correct": false},
+      {"text": "Social Networks", "is_correct": false},
+      {"text": "Product Recommendation", "is_correct": false},
+      {"text": "Speech Recognition", "is_correct": false},
+      {"text": "Personalisation", "is_correct": true},
+      {"text": "Video Repair", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What is the main language used for Machine Learning programming?",
+    "topic": "Machine Learning Programming",
+    "options": [
+      {"text": "Python", "is_correct": true},
+      {"text": "Java", "is_correct": false},
+      {"text": "C++", "is_correct": false},
+      {"text": "R", "is_correct": false}
+    ]
+  }
+]
+2026-04-20 15:43:46,188 | INFO | Completed AI processing for lecture 11 (3 questions)
+2026-04-20 16:02:55,279 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-20 16:02:56,005 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:02:56,036 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 16:02:56,314 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:02:56,345 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 16:02:56,607 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 16:02:56,872 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 16:02:57,455 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 16:02:57,721 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:02:57,754 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 16:03:03,749 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:03:03,794 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-20 16:03:03,849 | WARNING | Some parameters are on the meta device because they were offloaded to the cpu and disk.
+2026-04-20 16:03:36,006 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\uploads\1ac7b11d884c44dbac70bd6fba57cb0a_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-20 16:03:36,415 | INFO |   Total pages: 18
+2026-04-20 16:03:36,430 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-20 16:03:36,436 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-20 16:03:36,461 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-20 16:03:36,465 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-20 16:03:36,489 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-20 16:03:36,511 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-20 16:03:36,538 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-20 16:03:36,543 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-20 16:03:36,549 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-20 16:03:36,559 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-20 16:03:36,593 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-20 16:03:36,609 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-20 16:03:36,646 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-20 16:03:36,652 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-20 16:03:36,658 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-20 16:03:36,664 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-20 16:03:36,670 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-20 16:03:36,683 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-20 16:03:36,684 | INFO | Extraction complete. Total chars: 2026
+2026-04-20 16:03:36,685 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-20 16:03:36,686 | INFO | --------------------------------------------------------------------------------
+2026-04-20 16:03:36,798 | INFO | Starting AI processing for lecture 12
+2026-04-20 16:09:14,812 | INFO | RAW MODEL OUTPUT:
+[
+  {
+    "question": "Which statement best describes what Machine Learning is?",
+    "topic": "Machine Learning",
+    "options": [
+      {"text": "Machine Learning is getting computers to program themselves.", "is_correct": true},
+      {"text": "Machine Learning is automating the process of automation.", "is_correct": false},
+      {"text": "Machine Learning is like farming or gardening.", "is_correct": false},
+      {"text": "Machine Learning is about creating new algorithms.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "How do we typically use Machine Learning?",
+    "topic": "Machine Learning Applications",
+    "options": [
+      {"text": "Finance", "is_correct": false},
+      {"text": "Space Exploration", "is_correct": false},
+      {"text": "Robotics", "is_correct": false},
+      {"text": "Information Extraction", "is_correct": true},
+      {"text": "Social Networks", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What type of learning involves training with only a few desired outputs?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "Supervised Learning", "is_correct": false},
+      {"text": "Unsupervised Learning", "is_correct": false},
+      {"text": "Reinforcement Learning", "is_correct": false},
+      {"text": "Semi-supervised Learning", "is_correct": true}
+    ]
+  },
+  {
+    "question": "In which field can we find an example of 'Image Captioning'?",
+    "topic": "Machine Learning Applications",
+    "options": [
+      {"text": "Finance", "is_correct": false},
+      {"text": "Space Exploration", "is_correct": false},
+      {"text": "Robotics", "is_correct": false},
+      {"text": "Information Extraction", "is_correct": false},
+      {"text": "Social Networks", "is_correct": false},
+      {"text": "Product Recommendation", "is_correct": false},
+      {"text": "Speech Recognition", "is_correct": false},
+      {"text": "Personalisation", "is_correct": true},
+      {"text": "Video Repair", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What is the main language used for Machine Learning programming?",
+    "topic": "Machine Learning Programming",
+    "options": [
+      {"text": "Python", "is_correct": true},
+      {"text": "Java", "is_correct": false},
+      {"text": "C++", "is_correct": false},
+      {"text": "R", "is_correct": false}
+    ]
+  }
+]
+2026-04-20 16:09:14,839 | INFO | Completed AI processing for lecture 12 (3 questions)
+2026-04-20 16:26:52,254 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-20 16:26:53,124 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:26:53,125 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-20 16:26:53,156 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 16:26:53,432 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:26:53,464 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 16:26:53,737 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 16:26:53,996 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 16:26:54,582 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 16:26:54,845 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:26:54,877 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 16:27:00,527 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:27:00,567 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-20 16:27:53,684 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-20 16:27:54,343 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:27:54,376 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 16:27:54,650 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:27:54,681 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 16:27:54,942 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 16:27:55,198 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 16:27:55,745 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 16:27:56,013 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:27:56,045 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 16:28:00,613 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:28:00,706 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-20 16:33:29,841 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\uploads\5600c6bc119c48a3813e0eac421c3fb2_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-20 16:33:30,097 | INFO |   Total pages: 18
+2026-04-20 16:33:30,106 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-20 16:33:30,112 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-20 16:33:30,130 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-20 16:33:30,137 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-20 16:33:30,159 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-20 16:33:30,177 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-20 16:33:30,201 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-20 16:33:30,206 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-20 16:33:30,214 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-20 16:33:30,222 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-20 16:33:30,252 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-20 16:33:30,262 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-20 16:33:30,290 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-20 16:33:30,294 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-20 16:33:30,298 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-20 16:33:30,303 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-20 16:33:30,308 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-20 16:33:30,322 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-20 16:33:30,323 | INFO | Extraction complete. Total chars: 2026
+2026-04-20 16:33:30,324 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-20 16:33:30,325 | INFO | --------------------------------------------------------------------------------
+2026-04-20 16:33:30,346 | INFO | Starting AI processing for lecture 13
+2026-04-20 16:37:07,710 | INFO | RAW MODEL OUTPUT:
+[
+  {
+    "question": "Which statement best describes what Machine Learning is?",
+    "topic": "Machine Learning",
+    "options": [
+      {"text": "Machine Learning is getting computers to program themselves.", "is_correct": true},
+      {"text": "Machine Learning is automating the process of automation.", "is_correct": false},
+      {"text": "Machine Learning is like farming or gardening.", "is_correct": false},
+      {"text": "Machine Learning is about creating new algorithms.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "How do we typically use Machine Learning?",
+    "topic": "Machine Learning Applications",
+    "options": [
+      {"text": "Finance", "is_correct": false},
+      {"text": "Space Exploration", "is_correct": false},
+      {"text": "Robotics", "is_correct": false},
+      {"text": "Information Extraction", "is_correct": true},
+      {"text": "Social Networks", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What type of learning involves training with only a few desired outputs?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "Supervised Learning", "is_correct": false},
+      {"text": "Unsupervised Learning", "is_correct": false},
+      {"text": "Reinforcement Learning", "is_correct": false},
+      {"text": "Semi-supervised Learning", "is_correct": true}
+    ]
+  },
+  {
+    "question": "In which field can we find an example of 'Image Captioning'?",
+    "topic": "Machine Learning Applications",
+    "options": [
+      {"text": "Finance", "is_correct": false},
+      {"text": "Space Exploration", "is_correct": false},
+      {"text": "Robotics", "is_correct": false},
+      {"text": "Information Extraction", "is_correct": false},
+      {"text": "Social Networks", "is_correct": false},
+      {"text": "Product Recommendation", "is_correct": false},
+      {"text": "Speech Recognition", "is_correct": false},
+      {"text": "Personalisation", "is_correct": true},
+      {"text": "Video Repair", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What is the main language used for Machine Learning programming?",
+    "topic": "Machine Learning Programming",
+    "options": [
+      {"text": "Python", "is_correct": true},
+      {"text": "Java", "is_correct": false},
+      {"text": "C++", "is_correct": false},
+      {"text": "R", "is_correct": false}
+    ]
+  }
+]
+2026-04-20 16:37:07,743 | INFO | Completed AI processing for lecture 13 (3 questions)
+2026-04-20 16:51:56,559 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-20 16:51:57,648 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:51:57,679 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 16:51:57,935 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:51:57,936 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-20 16:51:57,966 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-20 16:51:58,230 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-20 16:51:58,486 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-20 16:51:59,030 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-20 16:51:59,324 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:51:59,360 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-20 16:52:05,209 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-20 16:52:05,243 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-22 11:35:43,585 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-22 11:35:44,581 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 11:35:44,628 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-22 11:35:44,918 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 11:35:44,970 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 11:35:45,351 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 11:35:45,991 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-22 11:35:46,587 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-22 11:35:46,915 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 11:35:46,962 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-22 11:35:56,725 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 11:35:56,733 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-22 11:35:56,773 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-22 11:35:56,835 | WARNING | Some parameters are on the meta device because they were offloaded to the cpu and disk.
+2026-04-22 11:41:24,098 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-22 11:41:24,707 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 11:41:24,750 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-22 11:41:25,034 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 11:41:25,035 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-22 11:41:25,072 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 11:41:25,349 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 11:41:25,612 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-22 11:41:26,171 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-22 11:41:26,444 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 11:41:26,494 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-22 11:41:33,739 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 11:41:33,778 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-24 12:05:45,952 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-24 12:05:46,931 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 12:05:46,966 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-24 12:05:47,281 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 12:05:47,282 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-24 12:05:47,319 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-24 12:05:47,615 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-24 12:05:47,882 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-24 12:05:48,483 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-24 12:05:48,765 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 12:05:48,799 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-24 12:05:57,006 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 12:05:57,041 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-24 12:05:57,083 | WARNING | Some parameters are on the meta device because they were offloaded to the disk and cpu.
+2026-04-24 15:03:45,791 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-24 15:03:46,522 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 15:03:46,523 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-24 15:03:46,555 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-24 15:03:46,857 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 15:03:46,945 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-24 15:03:47,221 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-24 15:03:47,548 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-24 15:03:48,155 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-24 15:03:48,420 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 15:03:48,451 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-24 15:03:54,339 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 15:03:54,414 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-24 15:10:13,900 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-24 15:10:14,543 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 15:10:14,574 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-24 15:10:14,834 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 15:10:14,835 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-24 15:10:14,866 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-24 15:10:15,128 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-24 15:10:15,401 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-24 15:10:15,972 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-24 15:10:16,237 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 15:10:16,268 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-24 15:10:23,538 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 15:10:23,574 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-24 15:10:23,611 | WARNING | Some parameters are on the meta device because they were offloaded to the cpu and disk.
+2026-04-24 15:18:29,518 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\uploads\c532092b187d4d6cb25640523b1c33ef_Lesson 1.2 Introduction of Machine Learning.pdf
+2026-04-24 15:18:29,862 | INFO |   Total pages: 18
+2026-04-24 15:18:29,878 | INFO |   Page 1/18 — 108 chars extracted
+2026-04-24 15:18:29,882 | INFO |   Page 2/18 — 43 chars extracted
+2026-04-24 15:18:29,903 | INFO |   Page 3/18 — 139 chars extracted
+2026-04-24 15:18:29,907 | INFO |   Page 4/18 — 24 chars extracted
+2026-04-24 15:18:29,930 | INFO |   Page 5/18 — 327 chars extracted
+2026-04-24 15:18:29,949 | INFO |   Page 6/18 — 247 chars extracted
+2026-04-24 15:18:29,974 | INFO |   Page 7/18 — 123 chars extracted
+2026-04-24 15:18:29,980 | INFO |   Page 8/18 — 28 chars extracted
+2026-04-24 15:18:29,986 | INFO |   Page 9/18 — 28 chars extracted
+2026-04-24 15:18:29,995 | INFO |   Page 10/18 — 82 chars extracted
+2026-04-24 15:18:30,028 | INFO |   Page 11/18 — 232 chars extracted
+2026-04-24 15:18:30,037 | INFO |   Page 12/18 — 104 chars extracted
+2026-04-24 15:18:30,066 | INFO |   Page 13/18 — 307 chars extracted
+2026-04-24 15:18:30,073 | INFO |   Page 14/18 — 34 chars extracted
+2026-04-24 15:18:30,078 | INFO |   Page 15/18 — 34 chars extracted
+2026-04-24 15:18:30,082 | INFO |   Page 16/18 — 34 chars extracted
+2026-04-24 15:18:30,087 | INFO |   Page 17/18 — 34 chars extracted
+2026-04-24 15:18:30,101 | INFO |   Page 18/18 — 64 chars extracted
+2026-04-24 15:18:30,102 | INFO | Extraction complete. Total chars: 2026
+2026-04-24 15:18:30,102 | INFO | Preview: Machine Learning Dr Changjiang He, Dr Kuo-Ming Chao Computer Science| School of Art University of Roehampton  Lesson 1.2 Introduction of Machine Learning  Contents • What is machine learning? • What are applications of machine learning? • What software can we use to implement machine learning?  What is Machine Learning  What is Machine Learning • Machine Learning is getting computers to program themselves. • If programming is automation, then machine learning is automating the process of automat...
+2026-04-24 15:18:30,103 | INFO | --------------------------------------------------------------------------------
+2026-04-24 15:18:30,146 | INFO | Starting AI processing for lecture 14
+2026-04-24 15:22:12,753 | INFO | RAW MODEL OUTPUT:
+[
+  {
+    "question": "Which statement best describes what Machine Learning is?",
+    "topic": "Machine Learning",
+    "options": [
+      {"text": "Machine Learning is getting computers to program themselves.", "is_correct": true},
+      {"text": "Machine Learning is automating the process of automation.", "is_correct": false},
+      {"text": "Machine Learning is like farming or gardening.", "is_correct": false},
+      {"text": "Machine Learning is about creating new algorithms.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "How do we typically use Machine Learning?",
+    "topic": "Machine Learning Applications",
+    "options": [
+      {"text": "Finance", "is_correct": false},
+      {"text": "Space Exploration", "is_correct": false},
+      {"text": "Robotics", "is_correct": false},
+      {"text": "Information Extraction", "is_correct": true},
+      {"text": "Social Networks", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What type of learning involves training with only a few desired outputs?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "Supervised Learning", "is_correct": false},
+      {"text": "Unsupervised Learning", "is_correct": false},
+      {"text": "Reinforcement Learning", "is_correct": false},
+      {"text": "Semi-supervised Learning", "is_correct": true}
+    ]
+  },
+  {
+    "question": "In which field can we find an example of 'Image Captioning'?",
+    "topic": "Machine Learning Applications",
+    "options": [
+      {"text": "Finance", "is_correct": false},
+      {"text": "Space Exploration", "is_correct": false},
+      {"text": "Robotics", "is_correct": false},
+      {"text": "Information Extraction", "is_correct": false},
+      {"text": "Social Networks", "is_correct": false},
+      {"text": "Product Recommendation", "is_correct": false},
+      {"text": "Speech Recognition", "is_correct": false},
+      {"text": "Personalisation", "is_correct": true},
+      {"text": "Video Repair", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What is the main language used for Machine Learning programming?",
+    "topic": "Machine Learning Programming",
+    "options": [
+      {"text": "Python", "is_correct": true},
+      {"text": "Java", "is_correct": false},
+      {"text": "C++", "is_correct": false},
+      {"text": "R", "is_correct": false}
+    ]
+  }
+]
+2026-04-24 15:22:12,795 | INFO | Completed AI processing for lecture 14 (3 questions)
+2026-04-24 16:44:03,542 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-24 16:44:04,771 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 16:44:04,802 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-24 16:44:05,084 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 16:44:05,116 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-24 16:44:05,394 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-24 16:44:05,651 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-24 16:44:06,294 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-24 16:44:06,568 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 16:44:06,569 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-24 16:44:06,601 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-24 16:44:12,328 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-24 16:44:12,364 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-24 16:47:38,950 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\uploads\e1b7caf8eb00498b91e076bb8c967721_Machine learning.pdf
+2026-04-24 16:47:38,987 | INFO |   Total pages: 6
+2026-04-24 16:47:39,139 | INFO |   Page 1/6 — 948 chars extracted
+2026-04-24 16:47:39,202 | INFO |   Page 2/6 — 659 chars extracted
+2026-04-24 16:47:39,267 | INFO |   Page 3/6 — 635 chars extracted
+2026-04-24 16:47:39,334 | INFO |   Page 4/6 — 555 chars extracted
+2026-04-24 16:47:39,416 | INFO |   Page 5/6 — 628 chars extracted
+2026-04-24 16:47:39,453 | INFO |   Page 6/6 — 273 chars extracted
+2026-04-24 16:47:39,454 | INFO | Extraction complete. Total chars: 3708
+2026-04-24 16:47:39,454 | INFO | Preview: Machine learning (ML) is a branch of Artificial Intelligence that focuses on building systems that can learn from data and improve over time without being explicitly programmed for every task. Instead of writing rules manually, we give the system examples, and it figures out patterns. 1. What is Machine Learning? At its core, machine learning is about learning a function: Input (data)→Output (prediction)\text{Input (data)} \rightarrow \text{Output (prediction)}Input (data)→Output (prediction) Fo...
+2026-04-24 16:47:39,454 | INFO | --------------------------------------------------------------------------------
+2026-04-24 16:47:39,587 | INFO | Starting AI processing for lecture 15
+2026-04-24 16:53:00,622 | INFO | RAW MODEL OUTPUT:
+[
+  {
+    "question": "What does 'Overfitting' refer to?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "When the model performs poorly on both training and testing data.", "is_correct": false},
+      {"text": "When the model has learned all the noise in the training data.", "is_correct": true},
+      {"text": "When the model requires more data than necessary to achieve good accuracy.", "is_correct": false},
+      {"text": "When the model's complexity matches the amount of available data.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "Which type of machine learning involves finding hidden patterns in large datasets?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "Unsupervised Learning", "is_correct": true},
+      {"text": "Supervised Learning", "is_correct": false},
+      {"text": "Reinforcement Learning", "is_correct": false},
+      {"text": "Classification", "is_correct": false}
+    ]
+  },
+  {
+    "question": "How do you choose the best model for your problem?",
+    "topic": "Workflow of Machine Learning",
+    "options": [
+      {"text": "Start with unsupervised learning and move to supervised learning if needed.", "is_correct": false},
+      {"text": "Choose the simplest model first, then gradually increase complexity as needed.", "is_correct": true},
+      {"text": "Always use reinforcement learning for complex problems.", "is_correct": false},
+      {"text": "Select the most popular tool before choosing any other method.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What is the main goal of optimization in machine learning?",
+    "topic": "Important Concepts",
+    "options": [
+      {"text": "To ensure the model always produces the same results.", "is_correct": false},
+      {"text": "To minimize the error between predicted values and actual values.", "is_correct": true},
+      {"text": "To maximize the number of correctly classified instances.", "is_correct": false},
+      {"text": "To find the exact solution to the problem.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "Why is generalization important in machine learning?",
+    "topic": "Important Concepts",
+    "options": [
+      {"text": "It ensures that the model will work perfectly on any new data.", "is_correct": false},
+      {"text": "It helps the model avoid making errors when predicting new data.", "is_correct": true},
+      {"text": "It guarantees that the model will never make mistakes.", "is_correct": false},
+      {"text": "It allows the model to learn faster by focusing only on relevant data.", "is_correct": false}
+    ]
+2026-04-24 16:53:00,630 | INFO | Completed AI processing for lecture 15 (0 questions)
+2026-04-25 09:35:59,031 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\uploads\024057f665b14823a1c3ba523a04a847_Machine learning.pdf
+2026-04-25 09:35:59,076 | INFO |   Total pages: 6
+2026-04-25 09:35:59,245 | INFO |   Page 1/6 — 948 chars extracted
+2026-04-25 09:35:59,313 | INFO |   Page 2/6 — 659 chars extracted
+2026-04-25 09:35:59,381 | INFO |   Page 3/6 — 635 chars extracted
+2026-04-25 09:35:59,450 | INFO |   Page 4/6 — 555 chars extracted
+2026-04-25 09:35:59,535 | INFO |   Page 5/6 — 628 chars extracted
+2026-04-25 09:35:59,576 | INFO |   Page 6/6 — 273 chars extracted
+2026-04-25 09:35:59,577 | INFO | Extraction complete. Total chars: 3708
+2026-04-25 09:35:59,578 | INFO | Preview: Machine learning (ML) is a branch of Artificial Intelligence that focuses on building systems that can learn from data and improve over time without being explicitly programmed for every task. Instead of writing rules manually, we give the system examples, and it figures out patterns. 1. What is Machine Learning? At its core, machine learning is about learning a function: Input (data)→Output (prediction)\text{Input (data)} \rightarrow \text{Output (prediction)}Input (data)→Output (prediction) Fo...
+2026-04-25 09:35:59,578 | INFO | --------------------------------------------------------------------------------
+2026-04-25 09:35:59,608 | INFO | Starting AI processing for lecture 16
+2026-04-25 09:41:09,359 | INFO | RAW MODEL OUTPUT:
+[
+  {
+    "question": "What does 'Overfitting' refer to?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "When the model performs poorly on both training and testing data.", "is_correct": false},
+      {"text": "When the model has learned all the noise in the training data.", "is_correct": true},
+      {"text": "When the model requires more data than necessary to achieve good accuracy.", "is_correct": false},
+      {"text": "When the model's complexity matches the amount of available data.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "Which type of machine learning involves finding hidden patterns in large datasets?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "Unsupervised Learning", "is_correct": true},
+      {"text": "Supervised Learning", "is_correct": false},
+      {"text": "Reinforcement Learning", "is_correct": false},
+      {"text": "Classification", "is_correct": false}
+    ]
+  },
+  {
+    "question": "How do you choose the best model for your problem?",
+    "topic": "Workflow of Machine Learning",
+    "options": [
+      {"text": "Start with unsupervised learning and move to supervised learning if needed.", "is_correct": false},
+      {"text": "Choose the simplest model first, then gradually increase complexity as needed.", "is_correct": true},
+      {"text": "Always use reinforcement learning for complex problems.", "is_correct": false},
+      {"text": "Select the most popular tool before choosing any other method.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What is the main goal of optimization in machine learning?",
+    "topic": "Important Concepts",
+    "options": [
+      {"text": "To ensure the model always produces the same results.", "is_correct": false},
+      {"text": "To minimize the error between predicted values and actual values.", "is_correct": true},
+      {"text": "To maximize the number of correctly classified instances.", "is_correct": false},
+      {"text": "To find the exact solution to the problem.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "Why is generalization important in machine learning?",
+    "topic": "Important Concepts",
+    "options": [
+      {"text": "It ensures that the model will work perfectly on any new data.", "is_correct": false},
+      {"text": "It helps the model avoid making errors when predicting new data.", "is_correct": true},
+      {"text": "It guarantees that the model will never make mistakes.", "is_correct": false},
+      {"text": "It allows the model to learn faster by focusing only on relevant data.", "is_correct": false}
+    ]
+2026-04-25 09:41:09,364 | INFO | Completed AI processing for lecture 16 (0 questions)
+2026-04-25 09:47:52,903 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 09:47:53,885 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:47:53,886 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 09:47:53,918 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:47:54,218 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:47:54,249 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:47:54,527 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 09:47:54,806 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 09:47:55,478 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 09:47:55,751 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:47:55,821 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:48:03,744 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:48:03,823 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:49:46,075 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 09:49:46,747 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:49:46,748 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 09:49:46,778 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:49:47,044 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:49:47,076 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:49:47,340 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 09:49:47,618 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 09:49:48,164 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 09:49:48,422 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:49:48,454 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:49:55,155 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:49:55,191 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:50:53,163 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 09:50:53,969 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:50:54,015 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:50:54,286 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:50:54,288 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 09:50:54,338 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:50:54,601 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 09:50:54,857 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 09:50:55,571 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 09:50:55,846 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:50:55,881 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:51:00,080 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:51:00,115 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:52:24,017 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 09:52:24,735 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:52:24,767 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:52:25,037 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:52:25,069 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:52:25,345 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 09:52:25,616 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 09:52:26,347 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 09:52:26,630 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:52:26,664 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:52:31,200 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:52:31,233 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:54:49,700 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 09:54:50,497 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:54:50,498 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 09:54:50,529 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:54:50,797 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:54:50,830 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:54:51,096 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 09:54:51,358 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 09:54:51,984 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 09:54:52,246 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:54:52,278 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 09:54:57,061 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 09:54:57,092 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-25 09:56:13,386 | INFO | Starting extraction → D:\top up\Final year project\AI-Power Learning Assistant\backend\uploads\12ca5125e38648f18c915307ef0e1392_Machine learning.pdf
+2026-04-25 09:56:13,435 | INFO |   Total pages: 6
+2026-04-25 09:56:13,586 | INFO |   Page 1/6 — 948 chars extracted
+2026-04-25 09:56:13,649 | INFO |   Page 2/6 — 659 chars extracted
+2026-04-25 09:56:13,719 | INFO |   Page 3/6 — 635 chars extracted
+2026-04-25 09:56:13,790 | INFO |   Page 4/6 — 555 chars extracted
+2026-04-25 09:56:13,871 | INFO |   Page 5/6 — 628 chars extracted
+2026-04-25 09:56:13,909 | INFO |   Page 6/6 — 273 chars extracted
+2026-04-25 09:56:13,910 | INFO | Extraction complete. Total chars: 3708
+2026-04-25 09:56:13,910 | INFO | Preview: Machine learning (ML) is a branch of Artificial Intelligence that focuses on building systems that can learn from data and improve over time without being explicitly programmed for every task. Instead of writing rules manually, we give the system examples, and it figures out patterns. 1. What is Machine Learning? At its core, machine learning is about learning a function: Input (data)→Output (prediction)\text{Input (data)} \rightarrow \text{Output (prediction)}Input (data)→Output (prediction) Fo...
+2026-04-25 09:56:13,910 | INFO | --------------------------------------------------------------------------------
+2026-04-25 09:56:13,933 | INFO | Starting AI processing for lecture 17
+2026-04-25 10:01:22,434 | INFO | [Attempt 1] RAW OUTPUT:
+[
+  {
+    "question": "What does 'Overfitting' mean?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "When a model performs poorly on both training and testing data.", "is_correct": false},
+      {"text": "When a model has learned all the patterns in the training data perfectly.", "is_correct": true},
+      {"text": "When a model requires more data than necessary to achieve good accuracy.", "is_correct": false},
+      {"text": "When a model cannot generalize well to new, unseen data.", "is_correct": true}
+    ]
+  },
+  {
+    "question": "Which type of machine learning involves finding hidden patterns in large datasets?",
+    "topic": "Types of Machine Learning",
+    "options": [
+      {"text": "Unsupervised Learning", "is_correct": true},
+      {"text": "Supervised Learning", "is_correct": false},
+      {"text": "Reinforcement Learning", "is_correct": false},
+      {"text": "Classification", "is_correct": false}
+    ]
+  },
+  {
+    "question": "How do you choose the best model for your problem?",
+    "topic": "Workflow of Machine Learning",
+    "options": [
+      {"text": "Start with unsupervised learning and move to supervised learning if needed.", "is_correct": false},
+      {"text": "Choose the simplest model first, then try more complex ones as needed.", "is_correct": true},
+      {"text": "Always use reinforcement learning for complex problems.", "is_correct": false},
+      {"text": "Use the most popular tool available for your project.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "What is the main difference between supervised and unsupervised learning?",
+    "topic": "Key Components of Machine Learning",
+    "options": [
+      {"text": "Supervised learning uses labeled data, while unsupervised learning uses unlabelled data.", "is_correct": true},
+      {"text": "Supervised learning models require more computational resources.", "is_correct": false},
+      {"text": "Unsupervised learning is easier to implement than supervised learning.", "is_correct": false},
+      {"text": "Both types of learning involve creating a model that makes predictions.", "is_correct": false}
+    ]
+  },
+  {
+    "question": "Why is generalization important in machine learning?",
+    "topic": "Important Concepts",
+    "options": [
+      {"text": "To ensure the model only works on the specific data it was trained on.", "is_correct": false},
+      {"text": "To prevent the model from making errors when predicting new data.", "is_correct": true},
+      {"text": "To make sure the model's predictions are always positive.", "is_correct": false},
+      {"text": "To guarantee the model will never make any mistakes.", "is_correct": false}
+    ]
+  }
+]
+2026-04-25 10:01:22,489 | INFO | Completed AI processing for lecture 17 (4 questions)
+2026-04-25 10:30:50,248 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 10:30:50,949 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 10:30:50,993 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 10:30:51,465 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 10:30:51,466 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 10:30:51,496 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 10:30:51,768 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 10:30:52,042 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 10:30:52,596 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 10:30:52,864 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 10:30:52,894 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 10:30:58,934 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 10:30:58,966 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-25 10:30:58,991 | WARNING | Some parameters are on the meta device because they were offloaded to the cpu and disk.
+2026-04-25 20:46:07,980 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 20:46:08,918 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:46:08,918 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 20:46:08,957 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 20:46:09,276 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:46:09,355 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 20:46:09,634 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 20:46:09,942 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 20:46:10,558 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 20:46:10,864 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:46:10,897 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 20:46:18,513 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:46:18,545 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-25 20:46:18,584 | WARNING | Some parameters are on the meta device because they were offloaded to the disk and cpu.
+2026-04-25 21:08:48,098 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 21:08:48,790 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 21:08:48,791 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 21:08:48,824 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 21:08:49,085 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 21:08:49,117 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 21:08:49,388 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 21:08:49,665 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 21:08:50,213 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 21:08:50,494 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 21:08:50,526 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 21:08:56,455 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 21:08:56,490 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-25 21:08:56,522 | WARNING | Some parameters are on the meta device because they were offloaded to the disk and cpu.
+2026-04-25 21:09:03,893 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-25 21:09:04,506 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 21:09:04,538 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 21:09:04,829 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 21:09:04,830 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 21:09:04,874 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 21:09:05,187 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 21:09:05,461 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 21:09:06,016 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-25 21:09:06,289 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 21:09:06,323 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-25 21:09:09,028 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 21:09:09,065 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-26 11:53:36,028 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-26 11:53:36,977 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 11:53:37,015 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-26 11:53:37,337 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 11:53:37,339 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-26 11:53:37,375 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 11:53:37,675 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-26 11:53:37,943 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-26 11:53:38,944 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-26 11:53:39,211 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 11:53:39,243 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-26 11:53:49,491 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 11:53:49,527 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-26 11:53:49,665 | WARNING | Some parameters are on the meta device because they were offloaded to the cpu and disk.
+2026-04-26 14:45:08,093 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-26 14:45:09,008 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:45:09,052 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-26 14:45:09,345 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:45:09,346 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-26 14:45:09,380 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 14:45:09,674 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-26 14:45:09,958 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-26 14:45:10,815 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-26 14:45:11,100 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:45:11,135 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-26 14:45:18,563 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:45:18,601 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-26 14:45:18,635 | WARNING | Some parameters are on the meta device because they were offloaded to the disk and cpu.
+2026-04-27 08:59:20,940 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-27 08:59:21,607 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-27 08:59:21,647 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-27 08:59:21,952 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-27 08:59:21,991 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-27 08:59:22,283 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-27 08:59:22,598 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-27 08:59:23,156 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-27 08:59:23,443 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-27 08:59:23,485 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-27 08:59:30,550 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-27 08:59:30,555 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-27 08:59:30,598 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-27 08:59:30,636 | WARNING | Some parameters are on the meta device because they were offloaded to the disk and cpu.
+2026-04-27 08:59:40,357 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-27 08:59:41,408 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-27 08:59:55,630 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 09:00:03,251 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 09:00:30,451 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-27 09:00:31,584 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-27 09:00:54,043 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-27 09:01:04,630 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-27 09:04:37,912 | INFO | Loading model: Qwen/Qwen2.5-1.5B-Instruct
+2026-04-27 09:04:38,526 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-27 09:04:38,526 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-27 09:04:38,567 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-27 09:04:38,858 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-27 09:04:38,900 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-27 09:04:39,191 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-27 09:04:39,473 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-27 09:04:40,030 | INFO | HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+2026-04-27 09:04:40,324 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-27 09:04:40,365 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/config.json "HTTP/1.1 200 OK"
+2026-04-27 09:04:47,570 | INFO | HTTP Request: HEAD https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-27 09:04:47,609 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/generation_config.json "HTTP/1.1 200 OK"
+2026-04-27 09:04:47,627 | WARNING | Some parameters are on the meta device because they were offloaded to the disk and cpu.
+2026-04-27 09:04:52,566 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:04:53,919 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:05:07,413 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:05:26,942 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:05:28,290 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:05:29,424 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:05:30,803 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:06:05,106 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:06:06,288 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:06:59,587 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:07:23,976 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:07:24,057 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:30:07,128 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:30:07,204 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:30:30,986 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:30:48,879 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:30:49,012 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:31:29,566 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:31:29,721 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:32:50,247 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:32:50,293 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:35:24,521 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 09:35:24,780 | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
